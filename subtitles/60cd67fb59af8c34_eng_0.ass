@@ -1,0 +1,418 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:21.04,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.68,0:00:25.24,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.84,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:30.88,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.56,0:01:31.44,Default,,0,0,0,,{\i1}In the previous episode…{\i0}
+Dialogue: 0,0:01:33.12,0:01:37.08,Default,,0,0,0,,I am so sorry for abandoning you,\NCocoa Jumbo.
+Dialogue: 0,0:01:37.16,0:01:39.40,Default,,0,0,0,,I will flatten you to the ground!
+Dialogue: 0,0:01:50.76,0:01:52.52,Default,,0,0,0,,Please don't!
+Dialogue: 0,0:01:57.00,0:02:00.80,Default,,0,0,0,,MR. BAGA GA'S SERVICE
+Dialogue: 0,0:02:14.76,0:02:15.68,Default,,0,0,0,,No!
+Dialogue: 0,0:02:20.32,0:02:21.56,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:02:21.64,0:02:23.36,Default,,0,0,0,,What's going on, Probe?
+Dialogue: 0,0:02:24.96,0:02:26.88,Default,,0,0,0,,Wait, who are you again?
+Dialogue: 0,0:02:26.96,0:02:29.24,Default,,0,0,0,,Me? I am your Mr. Boss.
+Dialogue: 0,0:02:29.32,0:02:31.04,Default,,0,0,0,,Mr. Boss?
+Dialogue: 0,0:02:35.36,0:02:36.36,Default,,0,0,0,,Mr. Boss!
+Dialogue: 0,0:02:37.28,0:02:38.84,Default,,0,0,0,,What's wrong with you, Probe?
+Dialogue: 0,0:02:38.92,0:02:41.88,Default,,0,0,0,,You keep having nightmares\Nresulting in memory loss.
+Dialogue: 0,0:02:41.96,0:02:45.12,Default,,0,0,0,,No way, Mr. Boss. How could I forget my--
+Dialogue: 0,0:02:45.20,0:02:46.56,Default,,0,0,0,,Wait! Who are you?
+Dialogue: 0,0:02:48.24,0:02:49.88,Default,,0,0,0,,I'm your Mr. Boss!
+Dialogue: 0,0:02:49.96,0:02:51.20,Default,,0,0,0,,Prove it.
+Dialogue: 0,0:02:52.00,0:02:53.68,Default,,0,0,0,,Here! Take a look at my ID.
+Dialogue: 0,0:02:53.76,0:02:54.96,Default,,0,0,0,,Give it to me!
+Dialogue: 0,0:02:55.04,0:02:56.56,Default,,0,0,0,,{\an8}MALE, GREEN, BROWN EYES
+Dialogue: 0,0:02:56.64,0:02:57.84,Default,,0,0,0,,Not even close!
+Dialogue: 0,0:03:01.68,0:03:04.96,Default,,0,0,0,,{\an8}Wait! This was taken when\NI was still in high school.
+Dialogue: 0,0:03:06.24,0:03:07.64,Default,,0,0,0,,Don't!
+Dialogue: 0,0:03:09.04,0:03:11.36,Default,,0,0,0,,You have accidentally shot Mr. Boss\N21 times.
+Dialogue: 0,0:03:14.32,0:03:16.36,Default,,0,0,0,,Please forgive me.
+Dialogue: 0,0:03:16.44,0:03:19.20,Default,,0,0,0,,I have no idea what's happening to me.
+Dialogue: 0,0:03:19.28,0:03:22.68,Default,,0,0,0,,I've got it covered.\NI'm contacting Mr. Bago Go.
+Dialogue: 0,0:03:22.76,0:03:24.84,Default,,0,0,0,,{\i1}Yes, sir, how may I be of assistance?{\i0}
+Dialogue: 0,0:03:24.92,0:03:30.08,Default,,0,0,0,,What in the world happened\Nto that handsome face of yours?
+Dialogue: 0,0:03:30.16,0:03:33.00,Default,,0,0,0,,It's Probe's doing. He attacked me again.
+Dialogue: 0,0:03:33.08,0:03:36.24,Default,,0,0,0,,Dear Robey, how could you do\Nsuch a thing to your boss?
+Dialogue: 0,0:03:37.40,0:03:38.44,Default,,0,0,0,,How could I?
+Dialogue: 0,0:03:38.52,0:03:40.04,Default,,0,0,0,,That's the reason I called--
+Dialogue: 0,0:03:40.12,0:03:42.04,Default,,0,0,0,,Wait! No need to explain.
+Dialogue: 0,0:03:42.12,0:03:45.32,Default,,0,0,0,,I can tell what's been bothering you\Nwith just one glance.
+Dialogue: 0,0:03:46.00,0:03:50.88,Default,,0,0,0,,Grab our Homing Nuclear Weapon L9000!
+Dialogue: 0,0:03:50.96,0:03:55.24,Default,,0,0,0,,I'll guarantee, if Probe uses this on you,\Nyou'll be obliterated.
+Dialogue: 0,0:03:55.32,0:03:58.28,Default,,0,0,0,,All your problems\Nwill be solved after that!
+Dialogue: 0,0:03:58.36,0:04:01.12,Default,,0,0,0,,Hey! A nuclear weapon\Nwon't solve my problem!
+Dialogue: 0,0:04:01.20,0:04:02.36,Default,,0,0,0,,Then why did you call?
+Dialogue: 0,0:04:02.44,0:04:06.88,Default,,0,0,0,,We called to ask if you could help\Nwith my massive memory loss.
+Dialogue: 0,0:04:07.64,0:04:09.52,Default,,0,0,0,,-Massive memory loss?\N-Yes!
+Dialogue: 0,0:04:09.60,0:04:13.76,Default,,0,0,0,,Since his return, Probe has suffered\Nfrom nightmares and memory loss.
+Dialogue: 0,0:04:13.84,0:04:16.28,Default,,0,0,0,,Mr. Boss has been hurt 21 out of 39 times.
+Dialogue: 0,0:04:16.36,0:04:18.20,Default,,0,0,0,,This is not good.
+Dialogue: 0,0:04:18.28,0:04:19.68,Default,,0,0,0,,{\i1}Not good at all, sir.{\i0}
+Dialogue: 0,0:04:19.76,0:04:23.44,Default,,0,0,0,,But don't worry! I have a solution\Nthat will fix Robey in no time!
+Dialogue: 0,0:04:23.52,0:04:24.36,Default,,0,0,0,,Really?
+Dialogue: 0,0:04:24.44,0:04:26.88,Default,,0,0,0,,It's simple, sir! Just buy a new one!
+Dialogue: 0,0:04:26.96,0:04:29.56,Default,,0,0,0,,Introducing the all-new\NRobey XL9000 Robot.
+Dialogue: 0,0:04:31.28,0:04:34.16,Default,,0,0,0,,This is the second time\Nyou've tried to sell me that!
+Dialogue: 0,0:04:34.88,0:04:37.24,Default,,0,0,0,,Worth a shot. Just in case.
+Dialogue: 0,0:04:40.16,0:04:42.80,Default,,0,0,0,,So, memory loss. What else?\NAny other symptoms?
+Dialogue: 0,0:04:42.88,0:04:45.72,Default,,0,0,0,,Yes, there are.\NSometimes I start seeing things.
+Dialogue: 0,0:04:46.44,0:04:48.64,Default,,0,0,0,,Seeing things? What exactly did you see?
+Dialogue: 0,0:04:48.72,0:04:51.52,Default,,0,0,0,,One time,\Nwhen Mr. Boss and I were walking around,
+Dialogue: 0,0:04:51.60,0:04:53.64,Default,,0,0,0,,I suddenly got really anxious.
+Dialogue: 0,0:04:53.72,0:04:56.28,Default,,0,0,0,,{\i1}I felt as if I was being chased{\i0}\N{\i1}by an evil robot.{\i0}
+Dialogue: 0,0:04:56.36,0:04:58.24,Default,,0,0,0,,You weren't that good to begin with.
+Dialogue: 0,0:04:58.32,0:04:59.32,Default,,0,0,0,,What?
+Dialogue: 0,0:05:00.12,0:05:04.84,Default,,0,0,0,,Nothing. I was just saying how good I am.\NSincerely helping Probe and all--
+Dialogue: 0,0:05:04.92,0:05:07.52,Default,,0,0,0,,"Sincerely"? You're helping us for free?
+Dialogue: 0,0:05:07.60,0:05:11.92,Default,,0,0,0,,Where did you go to school? Since when\Ndoes being sincere mean being free?
+Dialogue: 0,0:05:12.00,0:05:13.40,Default,,0,0,0,,How much is it?
+Dialogue: 0,0:05:13.48,0:05:17.48,Default,,0,0,0,,Don't worry about the price,\Nas long as you're sincere.
+Dialogue: 0,0:05:17.56,0:05:18.72,Default,,0,0,0,,I got it. Okay.
+Dialogue: 0,0:05:18.80,0:05:21.28,Default,,0,0,0,,Now, help me identify\Nall the symptoms, please.
+Dialogue: 0,0:05:21.36,0:05:23.00,Default,,0,0,0,,-Sure!\N-Sleep talking?
+Dialogue: 0,0:05:23.08,0:05:24.76,Default,,0,0,0,,-Yes.\N-Memory loss?
+Dialogue: 0,0:05:24.84,0:05:25.88,Default,,0,0,0,,Yes.
+Dialogue: 0,0:05:25.96,0:05:27.12,Default,,0,0,0,,Disturbing daydreams?
+Dialogue: 0,0:05:27.20,0:05:28.20,Default,,0,0,0,,Yes.
+Dialogue: 0,0:05:28.28,0:05:29.40,Default,,0,0,0,,Hallucinations?
+Dialogue: 0,0:05:29.48,0:05:31.28,Default,,0,0,0,,Not really.
+Dialogue: 0,0:05:31.36,0:05:33.88,Default,,0,0,0,,I hate to say it,\Nbut it's going to get worse.
+Dialogue: 0,0:05:33.96,0:05:35.60,Default,,0,0,0,,Oh no! I'm so scared.
+Dialogue: 0,0:05:35.68,0:05:37.96,Default,,0,0,0,,I think I have an idea\Nof what's going on here!
+Dialogue: 0,0:05:38.04,0:05:39.44,Default,,0,0,0,,You really do?
+Dialogue: 0,0:05:39.52,0:05:41.52,Default,,0,0,0,,It's chronic.
+Dialogue: 0,0:05:42.36,0:05:45.48,Default,,0,0,0,,I'm sorry for this,\Nand I hope that you'll stay strong.
+Dialogue: 0,0:05:45.56,0:05:47.16,Default,,0,0,0,,Mr. Boss--
+Dialogue: 0,0:05:47.24,0:05:51.16,Default,,0,0,0,,Don't worry, Probe. We'll find a way\Nto get through this together.
+Dialogue: 0,0:05:51.24,0:05:53.24,Default,,0,0,0,,This is lovesickness!
+Dialogue: 0,0:05:53.92,0:05:56.12,Default,,0,0,0,,Since when\Ncan robots develop lovesickness?
+Dialogue: 0,0:05:56.20,0:05:58.72,Default,,0,0,0,,Nobody is safe from this illness.
+Dialogue: 0,0:05:58.80,0:06:03.24,Default,,0,0,0,,Young and old. Rich and poor.\NRobots and non-robots alike.
+Dialogue: 0,0:06:03.32,0:06:05.52,Default,,0,0,0,,Enough! You're not fooling me!
+Dialogue: 0,0:06:05.60,0:06:07.60,Default,,0,0,0,,Take a look at my face.
+Dialogue: 0,0:06:07.68,0:06:11.48,Default,,0,0,0,,{\i1}Would an alien this adorable{\i0}\N{\i1}ever trick you?{\i0}
+Dialogue: 0,0:06:11.56,0:06:13.96,Default,,0,0,0,,You think that I'll fall for your tricks?
+Dialogue: 0,0:06:14.04,0:06:17.36,Default,,0,0,0,,How many times you have tricked me?
+Dialogue: 0,0:06:17.44,0:06:18.40,Default,,0,0,0,,Zero!
+Dialogue: 0,0:06:18.48,0:06:19.84,Default,,0,0,0,,Zero, you say!
+Dialogue: 0,0:06:19.92,0:06:23.64,Default,,0,0,0,,Who took my spaceship before?
+Dialogue: 0,0:06:23.72,0:06:26.28,Default,,0,0,0,,In return for an electric spatula!
+Dialogue: 0,0:06:26.36,0:06:29.68,Default,,0,0,0,,You're forgetting\Nthe free Mukalakus robot.
+Dialogue: 0,0:06:29.76,0:06:32.88,Default,,0,0,0,,Consider yourself lucky.\NA free robot with a spatula!
+Dialogue: 0,0:06:32.96,0:06:35.32,Default,,0,0,0,,Others don't get a spatula\Nwhen they buy a robot.
+Dialogue: 0,0:06:35.40,0:06:36.68,Default,,0,0,0,,He's got a point.
+Dialogue: 0,0:06:36.76,0:06:41.28,Default,,0,0,0,,You even lied that the Converter X\Ncould bring Probe back to life!
+Dialogue: 0,0:06:41.36,0:06:45.08,Default,,0,0,0,,How could you say that?\NWhat's in front of you?
+Dialogue: 0,0:06:45.16,0:06:47.52,Default,,0,0,0,,Didn't he come back to life?\NAre your eyes okay?
+Dialogue: 0,0:06:47.60,0:06:49.32,Default,,0,0,0,,Oh, he did.
+Dialogue: 0,0:06:49.40,0:06:52.44,Default,,0,0,0,,But he's not working straight!\NI'm the one getting hurt!
+Dialogue: 0,0:06:52.52,0:06:57.16,Default,,0,0,0,,His problems could be easily fixed\Nif he eats the Mind Raisins S900!
+Dialogue: 0,0:06:57.24,0:06:58.60,Default,,0,0,0,,That's why the poor memory!
+Dialogue: 0,0:06:59.52,0:07:01.60,Default,,0,0,0,,Would you like to buy these raisins?
+Dialogue: 0,0:07:01.68,0:07:03.60,Default,,0,0,0,,Please buy them! Pretty please!
+Dialogue: 0,0:07:03.68,0:07:04.80,Default,,0,0,0,,Enough!
+Dialogue: 0,0:07:04.88,0:07:07.32,Default,,0,0,0,,I'll never trust you again!
+Dialogue: 0,0:07:07.40,0:07:11.08,Default,,0,0,0,,Wait a minute!\NI'm okay if you never trust me again.
+Dialogue: 0,0:07:12.20,0:07:17.60,Default,,0,0,0,,{\i1}To redeem myself, sir,{\i0}\N{\i1}and to get Probe's memories back,{\i0}
+Dialogue: 0,0:07:17.68,0:07:20.56,Default,,0,0,0,,{\i1}I would like{\i0}\N{\i1}to recommend a friend of mine.{\i0}
+Dialogue: 0,0:07:20.64,0:07:21.64,Default,,0,0,0,,Friend of yours?
+Dialogue: 0,0:07:21.72,0:07:25.04,Default,,0,0,0,,He's an expert in memory loss treatment!
+Dialogue: 0,0:07:25.12,0:07:26.28,Default,,0,0,0,,Is that true?
+Dialogue: 0,0:07:26.36,0:07:28.96,Default,,0,0,0,,Of course. Have I ever lied to you before?
+Dialogue: 0,0:07:30.44,0:07:35.88,Default,,0,0,0,,If you ever lie to me again, I will never\Ndo business with you again! Ever!
+Dialogue: 0,0:07:35.96,0:07:39.36,Default,,0,0,0,,I don't mind if you don't want\Nto do business with me.
+Dialogue: 0,0:07:40.48,0:07:41.92,Default,,0,0,0,,Who is your friend?
+Dialogue: 0,0:07:42.00,0:07:44.72,Default,,0,0,0,,My friend is\Nthe most expert of all experts!
+Dialogue: 0,0:07:44.80,0:07:46.00,Default,,0,0,0,,Oh really?
+Dialogue: 0,0:07:46.08,0:07:49.36,Default,,0,0,0,,He is. He's the best there is.
+Dialogue: 0,0:07:49.44,0:07:52.88,Default,,0,0,0,,Even the experts go to him for help.\NThat's how good my friend is.
+Dialogue: 0,0:07:54.80,0:08:00.00,Default,,0,0,0,,Why can't you just trust me this once?\NJust look at his silhouette here!
+Dialogue: 0,0:08:00.08,0:08:01.96,Default,,0,0,0,,I can't stand it!
+Dialogue: 0,0:08:03.16,0:08:05.56,Default,,0,0,0,,I want a look\Nat this expert friend of yours first.
+Dialogue: 0,0:08:05.64,0:08:08.64,Default,,0,0,0,,He'll be here in a minute.\NGet ready, okay?
+Dialogue: 0,0:08:09.36,0:08:11.32,Default,,0,0,0,,I just want to see who this guy is!
+Dialogue: 0,0:08:11.40,0:08:12.64,Default,,0,0,0,,Sure thing.
+Dialogue: 0,0:08:16.48,0:08:20.20,Default,,0,0,0,,Is this the home of one Adu Du\Nand his trusted robot, Probe?
+Dialogue: 0,0:08:20.28,0:08:23.00,Default,,0,0,0,,Yes. I'm the Probe\Nthat you're looking for.
+Dialogue: 0,0:08:23.08,0:08:25.80,Default,,0,0,0,,Wait a second. Is that you, Bago Go?
+Dialogue: 0,0:08:25.88,0:08:29.76,Default,,0,0,0,,I'm not. You shouldn't make groundless\Naccusations like that. It's not nice.
+Dialogue: 0,0:08:29.84,0:08:33.76,Default,,0,0,0,,Oh really? Computer!\NAnalyze both of their facial features now!
+Dialogue: 0,0:08:33.84,0:08:35.04,Default,,0,0,0,,{\an8}Got it, Boss!
+Dialogue: 0,0:08:36.68,0:08:40.28,Default,,0,0,0,,{\i1}I have a feeling that{\i0}\N{\i1}he still doesn't believe me.{\i0}
+Dialogue: 0,0:08:40.36,0:08:43.84,Default,,0,0,0,,{\i1}You think I will fall for this?{\i0}
+Dialogue: 0,0:08:43.92,0:08:47.48,Default,,0,0,0,,{\i1}This is hard. How am I going to{\i0}\N{\i1}swindle his money of him now?{\i0}
+Dialogue: 0,0:08:47.56,0:08:49.00,Default,,0,0,0,,Analysis complete!
+Dialogue: 0,0:08:49.08,0:08:52.84,Default,,0,0,0,,There is a 99 percent probability\Nthat it is Bago Go,
+Dialogue: 0,0:08:52.92,0:08:55.72,Default,,0,0,0,,and only a one percent probability\Nthat it's not.
+Dialogue: 0,0:08:55.80,0:08:57.52,Default,,0,0,0,,That one percent is me!
+Dialogue: 0,0:08:58.20,0:09:00.16,Default,,0,0,0,,I knew it all along! They're not the same.
+Dialogue: 0,0:09:00.88,0:09:04.20,Default,,0,0,0,,Mr. Boss, it's not nice\Nto groundlessly accuse people!
+Dialogue: 0,0:09:04.28,0:09:07.40,Default,,0,0,0,,You are right.\NHe thought I was someone else.
+Dialogue: 0,0:09:07.48,0:09:12.00,Default,,0,0,0,,The person you see on the screen\Nis Bago Go, but I'm Baga Ga!
+Dialogue: 0,0:09:12.08,0:09:15.76,Default,,0,0,0,,You might be\Nhis doppelgänger or something.
+Dialogue: 0,0:09:17.04,0:09:20.32,Default,,0,0,0,,I came all the way here to help you.
+Dialogue: 0,0:09:20.40,0:09:23.76,Default,,0,0,0,,I was informed that you have\Na serious case of memory loss, yes?
+Dialogue: 0,0:09:23.84,0:09:25.28,Default,,0,0,0,,Yes.
+Dialogue: 0,0:09:25.36,0:09:28.04,Default,,0,0,0,,Now, I'm going to tell you this!
+Dialogue: 0,0:09:28.12,0:09:32.20,Default,,0,0,0,,I have the ability to cure any illness\Nin just four easy steps!
+Dialogue: 0,0:09:32.28,0:09:34.92,Default,,0,0,0,,That's wonderful. Tell me more.
+Dialogue: 0,0:09:35.00,0:09:39.00,Default,,0,0,0,,To begin this treatment,\Nwe need to interview the patient first.
+Dialogue: 0,0:09:39.08,0:09:42.32,Default,,0,0,0,,Second, diagnose the illness\Nand give pre-medications.
+Dialogue: 0,0:09:42.40,0:09:45.68,Default,,0,0,0,,Third, proceed to give the patient\Nall the proper medications.
+Dialogue: 0,0:09:45.76,0:09:47.16,Default,,0,0,0,,And fourthly?
+Dialogue: 0,0:09:47.24,0:09:49.68,Default,,0,0,0,,And finally, the payment.
+Dialogue: 0,0:09:51.64,0:09:53.68,Default,,0,0,0,,Now, let's get this treatment started.
+Dialogue: 0,0:10:00.44,0:10:01.92,Default,,0,0,0,,So, this is the problem.
+Dialogue: 0,0:10:02.72,0:10:03.84,Default,,0,0,0,,Is it really bad?
+Dialogue: 0,0:10:04.48,0:10:06.40,Default,,0,0,0,,My worries turned out to be true.
+Dialogue: 0,0:10:06.48,0:10:08.16,Default,,0,0,0,,He's already on level seven!
+Dialogue: 0,0:10:08.24,0:10:10.60,Default,,0,0,0,,We need to act fast\Nor he's going to get to level eight.
+Dialogue: 0,0:10:10.68,0:10:12.56,Default,,0,0,0,,It will get even worse then.
+Dialogue: 0,0:10:13.28,0:10:14.60,Default,,0,0,0,,We have to do something!
+Dialogue: 0,0:10:14.68,0:10:17.56,Default,,0,0,0,,Can you revive my memory?
+Dialogue: 0,0:10:17.64,0:10:21.20,Default,,0,0,0,,I can. Especially when I know\Nwhat's in your head.
+Dialogue: 0,0:10:21.28,0:10:23.20,Default,,0,0,0,,I think hypnosis might help.
+Dialogue: 0,0:10:23.28,0:10:26.84,Default,,0,0,0,,There's a high chance\Nthat it'll strengthen your memory.
+Dialogue: 0,0:10:27.48,0:10:28.52,Default,,0,0,0,,Is it painful?
+Dialogue: 0,0:10:28.60,0:10:30.88,Default,,0,0,0,,It hurts no more than a mosquito bite.
+Dialogue: 0,0:10:30.96,0:10:33.04,Default,,0,0,0,,You get hurt from hypnosis?
+Dialogue: 0,0:10:33.12,0:10:36.00,Default,,0,0,0,,Ouch! It hurts!
+Dialogue: 0,0:10:36.08,0:10:40.16,Default,,0,0,0,,This watch will swing from left to right,\Nand when I clap,
+Dialogue: 0,0:10:40.24,0:10:42.72,Default,,0,0,0,,I want you to give me\Nyour fullest attention.
+Dialogue: 0,0:10:42.80,0:10:44.80,Default,,0,0,0,,Then you'll enter into hypnosis.
+Dialogue: 0,0:10:44.88,0:10:46.44,Default,,0,0,0,,Okay.
+Dialogue: 0,0:10:47.00,0:10:50.00,Default,,0,0,0,,Meanwhile, I want to ask you for a favor.
+Dialogue: 0,0:10:50.08,0:10:54.24,Default,,0,0,0,,Could you please share stories\Nabout Probe? Could you?
+Dialogue: 0,0:10:54.32,0:10:55.64,Default,,0,0,0,,I'll try.
+Dialogue: 0,0:10:55.72,0:10:58.52,Default,,0,0,0,,Okay! Let's begin the treatment.
+Dialogue: 0,0:11:03.40,0:11:05.64,Default,,0,0,0,,Probe, do you remember
+Dialogue: 0,0:11:05.72,0:11:08.28,Default,,0,0,0,,how I found you at the scrapyard\Nand took you in?
+Dialogue: 0,0:11:08.36,0:11:11.04,Default,,0,0,0,,Mr. Boss! Thank you.
+Dialogue: 0,0:11:11.12,0:11:12.80,Default,,0,0,0,,Remember, Probe? Remember?
+Dialogue: 0,0:11:12.88,0:11:14.84,Default,,0,0,0,,I do.
+Dialogue: 0,0:11:14.92,0:11:16.72,Default,,0,0,0,,Hey, you! Snap out of it!
+Dialogue: 0,0:11:17.64,0:11:20.12,Default,,0,0,0,,My, oh, my, I underestimated my powers.
+Dialogue: 0,0:11:20.20,0:11:21.72,Default,,0,0,0,,I hypnotized myself.
+Dialogue: 0,0:11:22.56,0:11:25.16,Default,,0,0,0,,Why are you stopping? Continue!
+Dialogue: 0,0:11:25.24,0:11:27.88,Default,,0,0,0,,Before I met you, I was alone.
+Dialogue: 0,0:11:27.96,0:11:29.92,Default,,0,0,0,,{\i1}I had nobody.{\i0}
+Dialogue: 0,0:11:30.00,0:11:35.00,Default,,0,0,0,,{\i1}But after you came into my life,{\i0}\N{\i1}it wasn't that bad anymore.{\i0}
+Dialogue: 0,0:11:35.08,0:11:37.64,Default,,0,0,0,,{\i1}Because I had you by my side!{\i0}
+Dialogue: 0,0:11:37.72,0:11:39.92,Default,,0,0,0,,{\i1}You were my one and only friend, Probe.{\i0}
+Dialogue: 0,0:11:41.44,0:11:43.04,Default,,0,0,0,,Are you kidding, Mr. Boss?
+Dialogue: 0,0:11:43.68,0:11:45.92,Default,,0,0,0,,If I was your friend,\Nwhy did you bully me?
+Dialogue: 0,0:11:46.60,0:11:50.12,Default,,0,0,0,,You were supposed to stay hypnotized.\NWhy did you wake up?
+Dialogue: 0,0:11:50.20,0:11:51.52,Default,,0,0,0,,Ouch! That hurts!
+Dialogue: 0,0:11:51.60,0:11:53.32,Default,,0,0,0,,Close your eyes now!
+Dialogue: 0,0:11:53.40,0:11:54.40,Default,,0,0,0,,That hurt.
+Dialogue: 0,0:11:54.48,0:11:55.68,Default,,0,0,0,,That's too much.
+Dialogue: 0,0:11:55.76,0:11:57.00,Default,,0,0,0,,You may continue.
+Dialogue: 0,0:11:57.08,0:11:59.32,Default,,0,0,0,,Remember when we met Ochobot?
+Dialogue: 0,0:11:59.40,0:12:01.52,Default,,0,0,0,,We were so happy.
+Dialogue: 0,0:12:01.60,0:12:06.16,Default,,0,0,0,,{\i1}But then BoBoiBoy appeared{\i0}\N{\i1}and destroyed all of our plans.{\i0}
+Dialogue: 0,0:12:06.24,0:12:10.04,Default,,0,0,0,,{\i1}We've done everything in our power{\i0}\N{\i1}to put a stop to BoBoiBoy,{\i0}
+Dialogue: 0,0:12:10.12,0:12:12.20,Default,,0,0,0,,but nothing works!
+Dialogue: 0,0:12:12.28,0:12:14.80,Default,,0,0,0,,The closest we got a victory was that time
+Dialogue: 0,0:12:14.88,0:12:18.88,Default,,0,0,0,,{\an8}{\i1}we got the Mukalakus robot{\i0}\N{\i1}from that swindler Bago Go.{\i0}
+Dialogue: 0,0:12:18.96,0:12:21.52,Default,,0,0,0,,It's not nice to bad-mouth people.
+Dialogue: 0,0:12:21.60,0:12:24.28,Default,,0,0,0,,We fought BoBoiBoy day in and day out!
+Dialogue: 0,0:12:24.36,0:12:27.36,Default,,0,0,0,,Until the day Ejo Jo arrived on Earth!
+Dialogue: 0,0:12:28.00,0:12:30.88,Default,,0,0,0,,When that dreaded robot annihilated you!
+Dialogue: 0,0:12:30.96,0:12:33.20,Default,,0,0,0,,I couldn't do anything at that time.
+Dialogue: 0,0:12:33.92,0:12:36.20,Default,,0,0,0,,I felt so worthless!
+Dialogue: 0,0:12:37.40,0:12:38.64,Default,,0,0,0,,Ejo Jo showed no mercy.
+Dialogue: 0,0:12:38.72,0:12:41.04,Default,,0,0,0,,He even laughed at your demise.
+Dialogue: 0,0:12:41.12,0:12:43.24,Default,,0,0,0,,How dare Ejo Jo!
+Dialogue: 0,0:12:43.32,0:12:46.36,Default,,0,0,0,,Tell me where he lives.\NI'll teach him a lesson.
+Dialogue: 0,0:12:49.88,0:12:51.24,Default,,0,0,0,,Please, do carry on.
+Dialogue: 0,0:12:51.32,0:12:53.64,Default,,0,0,0,,Fortunately, BoBoiBoy was there to help.
+Dialogue: 0,0:12:53.72,0:12:57.56,Default,,0,0,0,,Who knew that\Nthe two of us could work together?
+Dialogue: 0,0:12:57.64,0:13:00.84,Default,,0,0,0,,{\i1}We defeated Ejo Jo{\i0}\N{\i1}and his destroyer robot!{\i0}
+Dialogue: 0,0:13:00.92,0:13:03.80,Default,,0,0,0,,Sadly, defeating him didn't mean anything.
+Dialogue: 0,0:13:03.88,0:13:06.08,Default,,0,0,0,,You left me all alone.
+Dialogue: 0,0:13:06.16,0:13:10.72,Default,,0,0,0,,{\i1}I tried getting you back,{\i0}\N{\i1}but nothing worked.{\i0}
+Dialogue: 0,0:13:10.80,0:13:11.76,Default,,0,0,0,,FAILED
+Dialogue: 0,0:13:11.84,0:13:15.80,Default,,0,0,0,,Thankfully, Bago Go and BoBoiBoy\Ncame to help us.
+Dialogue: 0,0:13:15.88,0:13:18.56,Default,,0,0,0,,See? That Bago Go guy\Nis not that bad after all.
+Dialogue: 0,0:13:18.64,0:13:22.08,Default,,0,0,0,,You finally came back to me, Probe.
+Dialogue: 0,0:13:22.16,0:13:25.12,Default,,0,0,0,,You may have lost\Nsome of your memories right now,
+Dialogue: 0,0:13:25.84,0:13:28.76,Default,,0,0,0,,but I never want to lose you again, Probe!
+Dialogue: 0,0:13:32.84,0:13:34.16,Default,,0,0,0,,Can we move along now?
+Dialogue: 0,0:13:36.96,0:13:38.56,Default,,0,0,0,,Okay! Get ready.
+Dialogue: 0,0:13:38.64,0:13:42.12,Default,,0,0,0,,I'm going to clap my hands,\Nand you're going to wake up from hypnosis!
+Dialogue: 0,0:13:43.52,0:13:45.48,Default,,0,0,0,,Thank you very much, Mr. Boss.
+Dialogue: 0,0:13:46.08,0:13:47.92,Default,,0,0,0,,How did we do, Baga Ga?
+Dialogue: 0,0:13:48.52,0:13:52.20,Default,,0,0,0,,He's getting better,\Nbut he is far from being fully cured.
+Dialogue: 0,0:13:52.28,0:13:56.16,Default,,0,0,0,,Is Probe going to be all right?
+Dialogue: 0,0:13:56.24,0:13:59.52,Default,,0,0,0,,Without the proper medicine,\Nhe doesn't have much time left.
+Dialogue: 0,0:13:59.60,0:14:01.08,Default,,0,0,0,,Two weeks, to say the least!
+Dialogue: 0,0:14:01.16,0:14:05.60,Default,,0,0,0,,Hurry up and go to the next step, please!\NBefore it's too late!
+Dialogue: 0,0:14:05.68,0:14:06.76,Default,,0,0,0,,If you insist.
+Dialogue: 0,0:14:06.84,0:14:12.40,Default,,0,0,0,,Introducing the amazing miracle-working\Nsea-cucumber oil!
+Dialogue: 0,0:14:12.48,0:14:17.60,Default,,0,0,0,,Apply gently on the affected area\N30 times a day for 30 days straight.
+Dialogue: 0,0:14:18.28,0:14:19.88,Default,,0,0,0,,That feels good.
+Dialogue: 0,0:14:19.96,0:14:25.92,Default,,0,0,0,,Add lime juice plus two spoons of\Nthis medicine to a glass of warm water!
+Dialogue: 0,0:14:26.00,0:14:28.92,Default,,0,0,0,,Then drink! It'll work, I guarantee it!
+Dialogue: 0,0:14:29.00,0:14:30.20,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:14:30.28,0:14:33.96,Default,,0,0,0,,Of course, sir.\NThis is the medicine of the century.
+Dialogue: 0,0:14:34.04,0:14:38.56,Default,,0,0,0,,It cures fever, flu, tummy ache,\Nmemory loss, acid reflux, sinus,
+Dialogue: 0,0:14:38.64,0:14:41.40,Default,,0,0,0,,dengue fever, heart attack,\Nchronic kidney disease.
+Dialogue: 0,0:14:45.12,0:14:46.56,Default,,0,0,0,,And many other "sis."
+Dialogue: 0,0:14:47.60,0:14:48.80,Default,,0,0,0,,That's amazing.
+Dialogue: 0,0:14:48.88,0:14:51.96,Default,,0,0,0,,You bet it is!\NThis is something very special.
+Dialogue: 0,0:14:52.04,0:14:55.92,Default,,0,0,0,,It's made from rare ingredients\Nthat are nearly impossible to find!
+Dialogue: 0,0:14:56.00,0:15:00.68,Default,,0,0,0,,{\i1}Infamous snow mushrooms that grow{\i0}\N{\i1}at the edge of the Wakakakewa volcano.{\i0}
+Dialogue: 0,0:15:00.76,0:15:03.60,Default,,0,0,0,,{\i1}Tears of a pregnant star tiger{\i0}\N{\i1}about to have her 13th litter.{\i0}
+Dialogue: 0,0:15:03.68,0:15:06.04,Default,,0,0,0,,{\i1}Essence of the boiled web{\i0}\N{\i1}of a giant space spider.{\i0}
+Dialogue: 0,0:15:06.12,0:15:08.72,Default,,0,0,0,,{\i1}And a leaf of a sacred spinach plant{\i0}\N{\i1}plucked under the full moon{\i0}
+Dialogue: 0,0:15:08.80,0:15:11.80,Default,,0,0,0,,{\i1}on the second day of the second week{\i0}\N{\i1}of school holidays!{\i0}
+Dialogue: 0,0:15:11.88,0:15:15.44,Default,,0,0,0,,Buy it for me!\NI'm feeling a lot better, Mr. Boss.
+Dialogue: 0,0:15:16.36,0:15:18.28,Default,,0,0,0,,How much will it cost?
+Dialogue: 0,0:15:18.36,0:15:21.32,Default,,0,0,0,,Don't be ridiculous. It is free of charge!
+Dialogue: 0,0:15:22.88,0:15:25.88,Default,,0,0,0,,Yes, it's free. I told you before.
+Dialogue: 0,0:15:25.96,0:15:29.44,Default,,0,0,0,,I'm nothing like\Nthat good-or-nothing swindler Bago Go.
+Dialogue: 0,0:15:29.52,0:15:31.84,Default,,0,0,0,,I am a 100 percent nice guy.
+Dialogue: 0,0:15:31.92,0:15:34.20,Default,,0,0,0,,That's beyond awesome!
+Dialogue: 0,0:15:34.28,0:15:37.36,Default,,0,0,0,,I'm relieved to hear that it's free.
+Dialogue: 0,0:15:37.44,0:15:40.64,Default,,0,0,0,,But if you wish to consume this medicine,
+Dialogue: 0,0:15:40.72,0:15:45.72,Default,,0,0,0,,you must use the Ancient Mystical Wooden\NChokecherry Mug for it to be effective.
+Dialogue: 0,0:15:45.80,0:15:47.96,Default,,0,0,0,,Can't we use any ordinary mug?
+Dialogue: 0,0:15:48.04,0:15:49.56,Default,,0,0,0,,No, you can't do that.
+Dialogue: 0,0:15:49.64,0:15:51.96,Default,,0,0,0,,That will make it not as effective.
+Dialogue: 0,0:15:52.04,0:15:54.64,Default,,0,0,0,,You have to use this mug. Or else!
+Dialogue: 0,0:15:54.72,0:15:57.12,Default,,0,0,0,,All right. How much will this mug\Ncost me, then?
+Dialogue: 0,0:15:57.20,0:16:02.00,Default,,0,0,0,,It's not that expensive!\NOnly 80 million and 80 cents!
+Dialogue: 0,0:16:02.08,0:16:06.04,Default,,0,0,0,,Eighty million and 80 cents?
+Dialogue: 0,0:16:07.72,0:16:09.92,Default,,0,0,0,,There goes my money.
+Dialogue: 0,0:16:10.00,0:16:12.36,Default,,0,0,0,,Okay now. Here's the medicine.
+Dialogue: 0,0:16:12.44,0:16:14.68,Default,,0,0,0,,And here's the Wooden Chokecherry Mug.
+Dialogue: 0,0:16:14.76,0:16:17.88,Default,,0,0,0,,Once treatment is completed,\Ngive me a call, okay?
+Dialogue: 0,0:16:17.96,0:16:20.64,Default,,0,0,0,,I want to make sure\Nyou have recovered 100 percent!
+Dialogue: 0,0:16:20.72,0:16:22.80,Default,,0,0,0,,May I have your phone number, then?
+Dialogue: 0,0:16:22.88,0:16:25.04,Default,,0,0,0,,I've forgotten my phone number.
+Dialogue: 0,0:16:25.12,0:16:27.64,Default,,0,0,0,,It's easy to forget things at my age.
+Dialogue: 0,0:16:27.72,0:16:30.16,Default,,0,0,0,,Why don't you call me\Nin the next two hours,
+Dialogue: 0,0:16:30.24,0:16:32.44,Default,,0,0,0,,and I'll give you my phone number, okay?
+Dialogue: 0,0:16:33.96,0:16:37.76,Default,,0,0,0,,Here are the receipts. I'll put them\Ninside your head compartment!
+Dialogue: 0,0:16:47.40,0:16:49.80,Default,,0,0,0,,Thank you for helping me with Probe.
+Dialogue: 0,0:16:49.88,0:16:50.76,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:16:50.84,0:16:52.28,Default,,0,0,0,,Not a problem.
+Dialogue: 0,0:16:52.36,0:16:54.08,Default,,0,0,0,,If anything comes up, do call!
+Dialogue: 0,0:16:54.16,0:16:55.36,Default,,0,0,0,,I'll be on my way!
+Dialogue: 0,0:16:56.04,0:16:58.64,Default,,0,0,0,,Bye! Thank you very much!
+Dialogue: 0,0:17:01.28,0:17:04.44,Default,,0,0,0,,How's Probe's memory-retrieving\Ntreatment going? Okay?
+Dialogue: 0,0:17:04.52,0:17:06.68,Default,,0,0,0,,You arrived as soon as he left?
+Dialogue: 0,0:17:07.64,0:17:09.68,Default,,0,0,0,,Something's fishy here.
+Dialogue: 0,0:17:11.24,0:17:12.76,Default,,0,0,0,,Which of you is Baga Ga?
+Dialogue: 0,0:17:12.84,0:17:14.36,Default,,0,0,0,,Is it you, or you?
+Dialogue: 0,0:17:14.44,0:17:15.60,Default,,0,0,0,,-Not me!\N-Not me!
+Dialogue: 0,0:17:15.68,0:17:17.52,Default,,0,0,0,,There he goes again.
+Dialogue: 0,0:17:17.60,0:17:19.36,Default,,0,0,0,,Are you the dreaded Baga Ga?
+Dialogue: 0,0:17:19.44,0:17:22.56,Default,,0,0,0,,I'm Bago Go! Not even close to Baga Ga!
+Dialogue: 0,0:17:22.64,0:17:24.08,Default,,0,0,0,,He's lying to us, Probe!
+Dialogue: 0,0:17:24.16,0:17:26.24,Default,,0,0,0,,How dare you lie to me!
+Dialogue: 0,0:17:26.32,0:17:28.44,Default,,0,0,0,,You got it all wrong. I am Bago Go.
+Dialogue: 0,0:17:28.52,0:17:30.72,Default,,0,0,0,,The greatest scammer. Believe me?
+Dialogue: 0,0:17:31.84,0:17:36.84,Default,,0,0,0,,Hold on! Are you angry because you\Ngot cheated by my friend just now!
+Dialogue: 0,0:17:36.92,0:17:37.84,Default,,0,0,0,,Cheated?
+Dialogue: 0,0:17:37.92,0:17:40.44,Default,,0,0,0,,Yes. Did he do some treatment on Probe?
+Dialogue: 0,0:17:40.52,0:17:44.44,Default,,0,0,0,,He just reconnected two cables that were\Nunplugged before inside Probe's head!
+Dialogue: 0,0:17:44.52,0:17:50.08,Default,,0,0,0,,I paid all that money\Njust to get two lousy cables reconnected!
+Dialogue: 0,0:17:50.96,0:17:55.76,Default,,0,0,0,,Did you really? How much was it? If it\Nwas me, I would go for 100,000 max!
+Dialogue: 0,0:17:55.84,0:17:57.68,Default,,0,0,0,,You just got scammed.
+Dialogue: 0,0:17:57.76,0:17:59.60,Default,,0,0,0,,Scammers must be eradicated!
+Dialogue: 0,0:17:59.68,0:18:02.32,Default,,0,0,0,,Calm down.\NI've turned over a new leaf now.
+Dialogue: 0,0:18:02.40,0:18:05.36,Default,,0,0,0,,I'll help reimburse\Nthe money you paid just now.
+Dialogue: 0,0:18:07.12,0:18:09.40,Default,,0,0,0,,{\an8}You got your money back.
+Dialogue: 0,0:18:09.48,0:18:11.56,Default,,0,0,0,,That doesn't mean anything to me!
+Dialogue: 0,0:18:11.64,0:18:17.28,Default,,0,0,0,,It doesn't? Maybe you would like to have\Nyour old spaceship back? Right?
+Dialogue: 0,0:18:17.36,0:18:18.60,Default,,0,0,0,,Yes, indeed!
+Dialogue: 0,0:18:18.68,0:18:21.08,Default,,0,0,0,,Done! You can have\Nyour old spaceship back!
+Dialogue: 0,0:18:21.16,0:18:23.92,Default,,0,0,0,,Promise that you're not going to shoot me.
+Dialogue: 0,0:18:24.00,0:18:25.80,Default,,0,0,0,,I'll get this allergic reaction.
+Dialogue: 0,0:18:25.88,0:18:29.04,Default,,0,0,0,,When exactly will I get my spaceship back?
+Dialogue: 0,0:18:29.12,0:18:31.16,Default,,0,0,0,,It will arrive three days from now.
+Dialogue: 0,0:18:32.12,0:18:35.84,Default,,0,0,0,,Stop messing around, Baga Ga!\NConfess, or I'll shoot!
+Dialogue: 0,0:18:35.92,0:18:38.96,Default,,0,0,0,,Okay, sir. You've pushed me to my limits,\Nso I might as well confess.
+Dialogue: 0,0:18:39.04,0:18:41.32,Default,,0,0,0,,I am Baga Ga!
+Dialogue: 0,0:18:41.40,0:18:43.08,Default,,0,0,0,,I knew it all along!
+Dialogue: 0,0:18:44.16,0:18:46.64,Default,,0,0,0,,No, don't! I just confessed, didn't I?
+Dialogue: 0,0:18:46.72,0:18:48.28,Default,,0,0,0,,Guilty!
+Dialogue: 0,0:18:50.28,0:18:51.80,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:18:51.88,0:18:54.16,Default,,0,0,0,,Serves you right! That'll teach you!
+Dialogue: 0,0:18:54.24,0:18:57.40,Default,,0,0,0,,New target acquired!\NYou are his accomplice, right?
+Dialogue: 0,0:18:57.48,0:19:00.16,Default,,0,0,0,,Please don't! I'm your Mr. Boss!
+Dialogue: 0,0:19:00.24,0:19:01.24,Default,,0,0,0,,Prove it!
+Dialogue: 0,0:19:01.32,0:19:03.36,Default,,0,0,0,,Have a look at my ID!
+Dialogue: 0,0:19:06.88,0:19:08.76,Default,,0,0,0,,You were such a dork back then, Mr. Boss.
+Dialogue: 0,0:19:09.40,0:19:11.56,Default,,0,0,0,,Mr. Boss, I was just messing with you.
+Dialogue: 0,0:19:11.64,0:19:15.32,Default,,0,0,0,,Messing with me? How dare you!
+Dialogue: 0,0:19:15.40,0:19:19.28,Default,,0,0,0,,Calm down, Mr. Boss!\NAll I did was trick Baga Ga, not you!
+Dialogue: 0,0:19:21.48,0:19:25.00,Default,,0,0,0,,I noticed that the phony Baga Ga\Nwas trying to trick us.
+Dialogue: 0,0:19:25.08,0:19:27.84,Default,,0,0,0,,So, I decided to get back at him!
+Dialogue: 0,0:19:27.92,0:19:30.32,Default,,0,0,0,,I pretended to lose my memories\Nto scare him!
+Dialogue: 0,0:19:31.16,0:19:32.80,Default,,0,0,0,,That was really--
+Dialogue: 0,0:19:34.28,0:19:35.44,Default,,0,0,0,,Sorry, Mr. Boss!
+Dialogue: 0,0:19:35.52,0:19:37.64,Default,,0,0,0,,That was really awesome!
+Dialogue: 0,0:19:39.20,0:19:41.12,Default,,0,0,0,,Splendid!
+Dialogue: 0,0:19:41.84,0:19:45.68,Default,,0,0,0,,You scared him\Nuntil he returned all of our money!
+Dialogue: 0,0:19:47.28,0:19:49.68,Default,,0,0,0,,We even managed to get our spaceship back.
+Dialogue: 0,0:19:49.76,0:19:51.48,Default,,0,0,0,,You did an awesome job!
+Dialogue: 0,0:19:52.04,0:19:55.12,Default,,0,0,0,,-See?\N-Brilliant, Probe!
+Dialogue: 0,0:19:56.88,0:19:59.92,Default,,0,0,0,,That really hurt.
+Dialogue: 0,0:20:00.00,0:20:02.84,Default,,0,0,0,,Serves you right! You dirty liar!
+Dialogue: 0,0:20:02.92,0:20:06.92,Default,,0,0,0,,How dare you charge me millions\Nto reconnect two unplugged cables!
+Dialogue: 0,0:20:07.00,0:20:09.04,Default,,0,0,0,,True! He even put on a disguise.
+Dialogue: 0,0:20:09.12,0:20:13.32,Default,,0,0,0,,Excuse me, why did you cancel\Nthe payment just now?
+Dialogue: 0,0:20:13.40,0:20:15.68,Default,,0,0,0,,There are two of them?
+Dialogue: 0,0:20:19.00,0:20:21.04,Default,,0,0,0,,I'm totally done for this time.
+Dialogue: 0,0:20:22.20,0:20:23.20,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:20:25.64,0:20:26.88,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:20:27.56,0:20:30.40,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.48,0:20:33.88,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:33.96,0:20:37.08,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.16,0:20:40.76,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:40.84,0:20:43.84,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:43.92,0:20:47.32,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.40,0:20:50.48,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:50.56,0:20:54.16,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.24,0:20:57.56,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:57.64,0:21:02.32,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.40,0:21:07.04,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:07.76,0:21:10.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:10.84,0:21:13.92,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.00,0:21:17.92,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.00,0:21:20.88,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:20.96,0:21:24.12,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.20,0:21:27.56,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:27.64,0:21:30.76,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:30.84,0:21:34.36,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.44,0:21:37.64,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:37.72,0:21:41.32,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.40,0:21:44.36,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.44,0:21:47.76,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:47.84,0:21:51.48,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.56,0:21:54.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:54.84,0:21:58.44,Default,,0,0,0,,{\i1}Hang on tight{\i0}
